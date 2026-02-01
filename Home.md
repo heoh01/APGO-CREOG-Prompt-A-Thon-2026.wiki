@@ -1,6 +1,6 @@
 # Welcome to the APGO-CREOG-Prompt-A-Thon-2026!
 
-To get started, please go to [chat.openai.com](https://chat.openai.com).  Link to NYU Langone GPT Studio [nyugpt.nyumc.org](https://nyugpt.nyumc.org). 
+To get started, please go to [OpenEvidence](https://www.openevidence.com) or [chat.openai.com](https://chat.openai.com).  
 
 We created multiple exercises, showcasing different capabilities of Generative AI for OBGYNs.  Explore each of the examples and test pre-established prompts. Feel free to test the limits! 
 
