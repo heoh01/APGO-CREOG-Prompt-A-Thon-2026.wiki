@@ -23,5 +23,4 @@ We created multiple exercises, showcasing different capabilities of Generative A
 * Click on a theme to view the instructions and sample text. All of the prompts and sample text included here are safe to use in a public Generative AI tool.
 * Using the sample text, create a prompt and submit it to ChatGPT
 * Discuss your results. Did the AI do what you wanted? Was it accurate? Complete? What prompting strategies produce better results?
-
-If you'd like even more text to work with (more clinical notes, signal data or quick wins) check out [this document here](https://nyulangone-my.sharepoint.com/:w:/g/personal/marisa_lewis_nyulangone_org/EZkKV0PWtPBGtza9BuH-yKkBIolkRfsPjmU9qDsxC3r6vA?e=A9FDMF) or our [OneDrive folder here](https://nyulangone-my.sharepoint.com/:f:/g/personal/gavriil_ilizarov_nyulangone_org/EpGf4qwTep5EozbfD4BT2moBkvHSvzCrNLT9kMPHGDx9qQ). 
+ 
