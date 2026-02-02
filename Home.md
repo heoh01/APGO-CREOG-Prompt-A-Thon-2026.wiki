@@ -10,7 +10,7 @@ We created multiple exercises, showcasing different capabilities of Generative A
 
 * **Case 3** Clinical: Patient Communication of Diagnostic Uncertainty ‐ [Pregnancy of Unknown Location Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-3:-Patient-Communication-of-Diagnostic-Uncertainty-%E2%80%90-Pregnancy-of-Unknown-Location)
 
-* **Case 4** Clinical: [Ultrasound Imaging Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-4:-Ultrasound-Imaging)
+* **Case 4** Clinical: [Ultrasound Imaging Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-5:-Research-Statistics)
 
 * **Case 5:** Research: [Statistics Case](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-5-:-Research-Statistics)
 
