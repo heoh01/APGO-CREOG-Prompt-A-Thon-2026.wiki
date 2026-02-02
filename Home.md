@@ -14,7 +14,7 @@ We created multiple exercises, showcasing different capabilities of Generative A
 
 * **Case 5:** Research: [Statistics Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-5:-Research-Statistics)
 
-* **Case 6:** Education: [Clinical: Patient Education](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-6:-Creating-Clinical-Summary-for-Resident-Learning-vs.-Patient-Counseling)
+* **Case 6:** Education: [Clinical: Patient Education](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-6:-Creating-Clinical-Summary-for-Resident-Learning-vs.-Patient-Counseling)
 
 * **Case 7:** Education: [Simulation Case/Mock Oral](https://github.com/arunayedla/OBGYNPrompt2025/wiki/Case-7:-Simulation-Case-Mock-Oral)
 
