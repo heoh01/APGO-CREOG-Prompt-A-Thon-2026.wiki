@@ -4,9 +4,9 @@ To get started, please go to [OpenEvidence](https://www.openevidence.com) or [ch
 
 We created multiple exercises, showcasing different capabilities of Generative AI for OBGYNs.  Explore each of the examples and test pre-established prompts. Feel free to test the limits! 
 
-* **Case 1** xxx - [Obstetrics Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-1:-xxx)
+* **Case 1** xxx - [xxx](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-1:-xxx)
 
-* **Case 2** xxx - [Gynecology Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-2:-Clinical-Diagnostic-Reasoning-%E2%80%90-Gynecology-Case)
+* **Case 2** xxx - [xxx](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-2:-xxx)
 
 * **Case 3** Clinical: Patient Communication of Diagnostic Uncertainty ‐ [Pregnancy of Unknown Location Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-3:-Patient-Communication-of-Diagnostic-Uncertainty-%E2%80%90-Pregnancy-of-Unknown-Location)
 
