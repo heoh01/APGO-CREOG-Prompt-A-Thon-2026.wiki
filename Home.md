@@ -8,19 +8,20 @@ We created multiple exercises, showcasing different capabilities of Generative A
 
 * **Case 2** xxx - [xxx](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-2:-xxx)
 
-* **Case 3** Clinical: Patient Communication of Diagnostic Uncertainty ‐ [Pregnancy of Unknown Location Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-3:-Patient-Communication-of-Diagnostic-Uncertainty-%E2%80%90-Pregnancy-of-Unknown-Location)
+* **Case 3** Education: Patient Communication of Diagnostic Uncertainty ‐ [Pregnancy of Unknown Location Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-3:-Patient-Communication-of-Diagnostic-Uncertainty-%E2%80%90-Pregnancy-of-Unknown-Location)
 
-* **Case 4** Clinical: [Ultrasound Imaging Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-4:-Ultrasound-Imaging)
+* **Case 4:** Education: [Simulation Case/Mock Oral](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-7:-Simulation-Case-Mock-Oral)
 
-* **Case 5:** Research: [Statistics Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-5:-Research-Statistics)
+* **Case 5** Clinical: [Ultrasound Imaging Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-4:-Ultrasound-Imaging)
 
-* **Case 6:** Education: [Clinical: Patient Education](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-6:-Creating-Clinical-Summary-for-Resident-Learning-vs.-Patient-Counseling)
+* **Case 6:** Clinical: [Clinical: Patient Education](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-6:-Creating-Clinical-Summary-for-Resident-Learning-vs.-Patient-Counseling)
 
-* **Case 7:** Education: [Simulation Case/Mock Oral](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-7:-Simulation-Case-Mock-Oral)
+* **Case 7** Clinical: Diagnostic Reasoning - [Obstetrics Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-1:-Clinical-Diagnostic-Reasoning-%E2%80%90-Obstetrics)
 
-* **Case 8** Clinical: Diagnostic Reasoning - [Obstetrics Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-1:-Clinical-Diagnostic-Reasoning-%E2%80%90-Obstetrics)
+* **Case 8** Clinical: Diagnostic Reasoning - [Gynecology Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-2:-Clinical-Diagnostic-Reasoning-%E2%80%90-Gynecology-Case)
 
-* **Case 9** Clinical: Diagnostic Reasoning - [Gynecology Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-2:-Clinical-Diagnostic-Reasoning-%E2%80%90-Gynecology-Case)
+* **Case 9:** Research: [Statistics Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-5:-Research-Statistics)
+
 
 **Get started by:**
 * Using the links at the top of this page to open the Public ChatGPT
