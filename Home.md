@@ -14,7 +14,7 @@ We created multiple exercises, showcasing different capabilities of Generative A
 
 * **Case 5** Clinical: [Clinical: Patient Education](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-6:-Creating-Clinical-Summary-for-Resident-Learning-vs.-Patient-Counseling)
 
-* **Case 6** Research: [Statistics Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-5:-Research-Statistics)
+* **Case 6** Research: [Statistics Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-6:-Research-Statistics)
 
 * **Case 7** Clinical: Diagnostic Reasoning - [Obstetrics Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-1:-Clinical-Diagnostic-Reasoning-%E2%80%90-Obstetrics)
 
