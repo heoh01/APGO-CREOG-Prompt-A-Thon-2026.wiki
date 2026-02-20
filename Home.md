@@ -4,7 +4,7 @@ To get started, please go to [OpenEvidence](https://www.openevidence.com) or [ch
 
 We created multiple exercises, showcasing different capabilities of Generative AI for OBGYNs.  Explore each of the examples and test pre-established prompts. Feel free to test the limits! 
 
-* **Case 1** Create A Teaching Slide Deck on Recurrent Pregnancy Loss - [Create A Teaching Slide Deck on Recurrent Pregnancy Loss](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-1:-Create-a-teaching-slide-deck-on-Recurrent-Pregnancy-Loss)
+* **Case 1** Education:  Teaching Slide Deck on Recurrent Pregnancy Loss - [Create A Teaching Slide Deck on Recurrent Pregnancy Loss](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-1:-Create-a-teaching-slide-deck-on-Recurrent-Pregnancy-Loss)
 
 * **Case 2** xxx - [xxx](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-2:-xxx)
 
