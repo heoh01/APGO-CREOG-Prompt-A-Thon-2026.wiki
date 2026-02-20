@@ -1,4 +1,4 @@
-Case 6: Clinical Diagnostic Reasoning - Obstetrics 
+Case 7: Clinical Diagnostic Reasoning - Obstetrics 
 
 Below are prompts and a clinical case for you to practice using AI to assist your clinical reasoning. Use the tasks and sample prompts below to reason through the case, create a differential, and plan next steps for this patient.
 ## Example tasks to try with this theme: ##
