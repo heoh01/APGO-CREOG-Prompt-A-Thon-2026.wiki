@@ -10,7 +10,7 @@ We created multiple exercises, showcasing different capabilities of Generative A
 
 * **Case 3** Education: Patient Communication of Diagnostic Uncertainty ‐ [Pregnancy of Unknown Location Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-3:-Patient-Communication-of-Diagnostic-Uncertainty-%E2%80%90-Pregnancy-of-Unknown-Location)
 
-* **Case 4** Education: [Simulation Case/Mock Oral](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-7:-Simulation-Case-Mock-Oral)
+* **Case 4** Education: [Simulation Case/Mock Oral](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-4:-Simulation-Case-Mock-Oral)
 
 * **Case 5** Clinical: [Clinical: Patient Education](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-6:-Creating-Clinical-Summary-for-Resident-Learning-vs.-Patient-Counseling)
 
