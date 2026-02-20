@@ -6,7 +6,7 @@ We created multiple exercises, showcasing different capabilities of Generative A
 
 * **Case 1** Education:  Teaching Slide Deck on Recurrent Pregnancy Loss - [Create A Teaching Slide Deck on Recurrent Pregnancy Loss](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-1:-Create-a-teaching-slide-deck-on-Recurrent-Pregnancy-Loss)
 
-* **Case 2** Journal Club Moderator Prompt - [Journal Club Moderator Prompt](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-2:-Journal-Club-Moderator-Prompt)
+* **Case 2** Journal Club Moderator Prompt ‐ [Journal Club Moderator Prompt](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-2:-Journal-Club-Moderator-Prompt)
 
 * **Case 3** Education: Patient Communication of Diagnostic Uncertainty ‐ [Pregnancy of Unknown Location Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-3:-Patient-Communication-of-Diagnostic-Uncertainty-%E2%80%90-Pregnancy-of-Unknown-Location)
 
