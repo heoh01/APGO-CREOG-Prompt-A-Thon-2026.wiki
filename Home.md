@@ -18,7 +18,7 @@ We created multiple exercises, showcasing different capabilities of Generative A
 
 * **Case 7** Clinical: Diagnostic Reasoning - [Obstetrics Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-7:-Clinical-Diagnostic-Reasoning-%E2%80%90-Obstetrics)
 
-* **Case 8** Clinical: Diagnostic Reasoning - [Gynecology Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-2:-Clinical-Diagnostic-Reasoning-%E2%80%90-Gynecology-Case)
+* **Case 8** Clinical: Diagnostic Reasoning - [Gynecology Case](https://github.com/heoh01/APGO-CREOG-Prompt-A-Thon-2026/wiki/Case-8:-Clinical-Diagnostic-Reasoning-%E2%80%90-GYN)
 
 
 
